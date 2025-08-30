@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "is_enabled": true,
+      "notification_type": {
+        "display_name": "Morning Reminder",
+        "description": "Don't forget your morning exercise!",
+        "time": "14:58"
+      }
+    },
+    {
+      "id": "2",
+      "is_enabled": true,
+      "notification_type": {
+        "display_name": "Lunch Reminder",
+        "description": "Time to have lunch!",
+        "time": "14:59"
+      }
+    }
+  ]
+}
